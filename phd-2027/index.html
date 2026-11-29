@@ -31,8 +31,7 @@
       .school-list th a:hover { text-decoration-color: currentColor; }
       .school-list small { display: block; margin-top: .25rem; color: var(--muted); font-size: .875rem; font-weight: 450; }
       .date { width: 7%; font-variant-numeric: tabular-nums; white-space: nowrap; }
-      .faculty { width: 25%; }
-      .faculty, .fit { line-height: 1.5; }
+      .fit { line-height: 1.5; }
       .school-list td:last-child { padding-right: 0; }
       .statement { display: grid; grid-template-columns: minmax(14rem, .7fr) minmax(0, 1.7fr); gap: 2rem; padding-top: 2.4rem; }
       .statement-copy { max-width: 42rem; }
@@ -49,8 +48,7 @@
         .school-list tbody th, .school-list td { width: auto; padding: 0; border: 0; }
         .school-list tbody th { grid-column: 1; grid-row: 1; }
         .school-list .date { grid-column: 2; grid-row: 1; color: var(--muted); }
-        .school-list .faculty, .school-list .fit { grid-column: 1 / -1; }
-        .faculty { font-weight: 600; }
+        .school-list .fit { grid-column: 1 / -1; }
         .statement { display: block; }
         .statement h2 { margin-bottom: 1.1rem; }
       }
@@ -97,81 +95,69 @@
       </div>
       <section class="list-section" id="programs" aria-labelledby="programs-title">
         <h2 class="section-title" id="programs-title">School list</h2>
-        <table class="school-list" aria-label="Programs, application deadlines, faculty of interest, and research interests">
+        <table class="school-list" aria-label="Programs, application deadlines, and research interests">
           <thead>
-            <tr><th scope="col">Deadline (2026)</th><th scope="col">PhD program</th><th scope="col">Faculty of interest</th><th scope="col">What I’d like to study</th></tr>
+            <tr><th scope="col">Deadline (2026)</th><th scope="col">PhD program</th><th scope="col">What I’d like to study</th></tr>
           </thead>
           <tbody>
             <tr>
               <td class="date"><time datetime="2026-12-01">Dec 1</time></td>
               <th scope="row"><a href="https://eecs.berkeley.edu/academics/graduate/research-programs/admissions/">University of California, Berkeley</a><small>EECS · Computer Science</small></th>
-              <td class="faculty">Angjoo Kanazawa and Alexei A. Efros</td>
               <td class="fit">Recovering motion and geometry from ordinary videos so that a reconstruction can be edited and viewed from a new camera.</td>
             </tr>
             <tr>
               <td class="date"><time datetime="2026-12-01">Dec 1</time></td>
               <th scope="row"><a href="https://siebelschool.illinois.edu/admissions/graduate/application-deadlines">University of Illinois Urbana-Champaign</a><small>Computer Science</small></th>
-              <td class="faculty">Shenlong Wang and Saurabh Gupta</td>
               <td class="fit">Inferring how an object will respond to a push and testing that prediction against a robot’s interaction with it.</td>
             </tr>
             <tr>
               <td class="date"><time datetime="2026-12-08">Dec 8</time></td>
               <th scope="row"><a href="https://www.cs.stanford.edu/admissions-graduate-application-deadlines">Stanford University</a><small>Computer Science</small></th>
-              <td class="faculty">Jiajun Wu and Shuran Song</td>
               <td class="fit">Connecting physical scene understanding with imitation. I want to study what a robot can infer about a task from one demonstration.</td>
             </tr>
             <tr>
               <td class="date"><time datetime="2026-12-09">Dec 9</time></td>
               <th scope="row"><a href="https://admissions.scs.cmu.edu/portal/apply_gr">Carnegie Mellon University</a><small>Robotics Institute · Robotics</small></th>
-              <td class="faculty">Shubham Tulsiani, Minchen Li, and Katerina Fragkiadaki</td>
               <td class="fit">Building deformable scene models from images and testing which geometric or material details matter when a policy acts in the reconstructed scene.</td>
             </tr>
             <tr>
               <td class="date"><time datetime="2026-12-10">Dec 10</time></td>
               <th scope="row"><a href="https://cs-www.uchicago.edu/academics/admission/">University of Chicago</a><small>Computer Science</small></th>
-              <td class="faculty">Michael Maire and Haozhi Qi</td>
               <td class="fit">Extending my work on material-aware scene editing to predict the effects of contact during manipulation.</td>
             </tr>
             <tr>
               <td class="date"><time datetime="2026-12-15">Dec 15</time></td>
               <th scope="row"><a href="https://www.engineering.columbia.edu/admissions-aid/graduate-admissions/how-apply/application-requirements">Columbia University</a><small>Computer Science</small></th>
-              <td class="faculty">Yunzhu Li and Carl Vondrick</td>
               <td class="fit">Learning object dynamics from interaction and using video generation to ask how the same scene would evolve under a different action.</td>
             </tr>
             <tr>
               <td class="date"><time datetime="2026-12-15">Dec 15</time></td>
               <th scope="row"><a href="https://www.cs.cornell.edu/phd-computer-science/apply">Cornell University</a><small>Computer Science</small></th>
-              <td class="faculty">Wei-Chiu Ma and Kuan Fang</td>
               <td class="fit">Learning a 4D representation that retains the object motions a robot needs when the viewpoint or the task changes.</td>
             </tr>
             <tr>
               <td class="date"><time datetime="2026-12-15">Dec 15</time></td>
               <th scope="row"><a href="https://gsas.harvard.edu/program/computer-science">Harvard University</a><small>SEAS · Computer Science</small></th>
-              <td class="faculty">Qianqian Wang and Yilun Du</td>
               <td class="fit">Combining persistent 4D scene geometry with generative world models that let a robot compare the consequences of possible actions.</td>
             </tr>
             <tr>
               <td class="date"><time datetime="2026-12-15">Dec 15</time></td>
               <th scope="row"><a href="https://www.cs.jhu.edu/academic-programs/graduate-studies/phd-program/">Johns Hopkins University</a><small>Computer Science</small></th>
-              <td class="faculty">Anand Bhattad and Alan Yuille</td>
-              <td class="fit">Building on my work with Anand to infer object parts and material properties from images, then testing those inferences through physical edits.</td>
+              <td class="fit">Inferring object parts and material properties from images, then testing those inferences through physical edits.</td>
             </tr>
             <tr>
               <td class="date"><time datetime="2026-12-15">Dec 15</time></td>
               <th scope="row"><a href="https://www.cs.princeton.edu/grad/admissions-requirements">Princeton University</a><small>Computer Science</small></th>
-              <td class="faculty">Yuke Zhu and Jia Deng</td>
               <td class="fit">Using articulated, simulation-ready objects to study whether a manipulation skill transfers to a new object or a new sequence of steps.</td>
             </tr>
             <tr>
               <td class="date"><time datetime="2026-12-15">Dec 15</time></td>
               <th scope="row"><a href="https://gradadm.engineering.upenn.edu/how-to-apply/">University of Pennsylvania</a><small>Computer and Information Science</small></th>
-              <td class="faculty">Jiatao Gu, Lingjie Liu, and Jiayuan Mao</td>
-              <td class="fit">Building on my internship with Jiatao to connect controllable 4D world models with policies that can carry out new combinations of familiar skills.</td>
+              <td class="fit">Connecting controllable 4D world models with policies that can carry out new combinations of familiar skills.</td>
             </tr>
             <tr>
               <td class="date"><time datetime="2026-12-15">Dec 15</time></td>
               <th scope="row"><a href="https://www.cs.washington.edu/academics/graduate/phd-program/phd-admissions/">University of Washington, Seattle</a><small>Allen School · Computer Science &amp; Engineering</small></th>
-              <td class="faculty">Nicholas Sharp and Abhishek Gupta</td>
               <td class="fit">Designing geometric representations that are cheap to update, then testing whether those updates help a robot predict its next observation.</td>
             </tr>
           </tbody>
