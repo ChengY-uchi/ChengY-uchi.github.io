@@ -104,16 +104,35 @@
             <div class="publication-copy">
               <p class="venue">In submission · 2026</p>
               <h3>WAIT: When to Advance in In-Context Imitation of Long Tasks</h3>
-              <p class="authors"><strong><a href="https://openreview.net/profile?id=~Cheng_Yang30" target="_blank" rel="noreferrer">Cheng Yang</a></strong>,
-                <a href="https://openreview.net/profile?id=~Xiangjun_Fu1" target="_blank" rel="noreferrer">Xiangjun Fu</a>,
+              <p class="authors"><strong><a href="https://openreview.net/profile?id=~Cheng_Yang30" target="_blank" rel="noreferrer">Cheng Yang</a></strong><sup>*</sup>,
+                <a href="https://openreview.net/profile?id=~Xiangjun_Fu1" target="_blank" rel="noreferrer">Xiangjun Fu</a><sup>*</sup>,
                 <a href="https://openreview.net/profile?id=~Mutian_Tong1" target="_blank" rel="noreferrer">Mutian Tong</a>,
                 <a href="https://openreview.net/profile?id=~Yuchen_Zhou8" target="_blank" rel="noreferrer">Yuchen Zhou</a>,
                 <a href="https://openreview.net/profile?id=~Jiayuan_Mao1" target="_blank" rel="noreferrer">Jiayuan Mao</a>,
-                <a href="https://openreview.net/profile?id=~Jiatao_Gu1" target="_blank" rel="noreferrer">Jiatao Gu</a>
+                <a href="https://openreview.net/profile?id=~Jiatao_Gu1" target="_blank" rel="noreferrer">Jiatao Gu</a><br>
+                <small>* Equal contribution.</small>
               </p>
-              <p class="paper-summary">Demonstration-conditioned policies trained on short tasks tend to read later parts of a demonstration before the current step is finished. WAIT estimates which parts of the demonstration have been completed and gates the attention accordingly, so that a policy trained on one- and two-step tasks can follow longer demonstrations. An earlier version, <em>Decoupled Reading</em>, was accepted at the CoRL 2026 Workshop on Compositional Generalization for Real-World Robot Learning.</p>
+              <p class="paper-summary">Demonstration-conditioned policies trained on short tasks tend to read later parts of a demonstration before the current step is finished. WAIT estimates which parts of the demonstration have been completed and gates the attention accordingly, so that a policy trained on one- and two-step tasks can follow longer demonstrations. This work builds on <a href="#decoupled-reading"><em>Decoupled Reading</em></a>.</p>
               <div class="paper-links">
                 <a href="./assets/videos/wait_robotwin_comparison.mp4" target="_blank" rel="noreferrer">Video</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="publication reveal" id="decoupled-reading">
+            <div class="publication-visual has-image">
+              <img src="./assets/imgs/decoupled-reading.png" alt="A learned reader selects a window of demonstration frames for a frozen robot policy." loading="lazy" />
+            </div>
+            <div class="publication-copy">
+              <p class="venue">CoRL 2026 Workshop on Compositional Generalization for Real-World Robot Learning</p>
+              <h3>Decoupled Reading: Letting Demonstration-Conditioned Policies Follow Longer Compositions</h3>
+              <p class="authors"><strong><a href="https://openreview.net/profile?id=~Cheng_Yang30" target="_blank" rel="noreferrer">Cheng Yang</a></strong>,
+                <a href="https://openreview.net/profile?id=~Xiangjun_Fu1" target="_blank" rel="noreferrer">Xiangjun Fu</a>,
+                <a href="https://openreview.net/profile?id=~Jiatao_Gu1" target="_blank" rel="noreferrer">Jiatao Gu</a>
+              </p>
+              <p class="paper-summary">A robot can lose its place when a demonstration runs ahead of its actions. We train a reader on short tasks to select the frames a frozen policy sees. On three-step LIBERO-Gen tasks, the full method raises success from 0.4% to 79.3% with the same action policy.</p>
+              <div class="paper-links">
+                <a href="https://openreview.net/pdf?id=OudVNLUXDo" target="_blank" rel="noreferrer">PDF</a>
               </div>
             </div>
           </article>
